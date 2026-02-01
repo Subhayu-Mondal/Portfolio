@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Subhayu Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <script
+      src="https://kit.fontawesome.com/647a9f507c.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+
+  <body>
+    <div id="header">
+      <div class="container">
+        <nav>
+          <img src="images/logo.png" class="logo" />
+          <ul id="sidemenu">
+            <li>
+              <a href="#header"
+                ><i class="fa-solid fa-house-chimney nav-icon"></i>Home</a
+              >
+            </li>
+            <li>
+              <a href="#about"
+                ><i class="fa-solid fa-user nav-icon"></i>About</a
+              >
+            </li>
+            <li>
+              <a href="#services"
+                ><i class="fa-solid fa-gear nav-icon"></i>Services</a
+              >
+            </li>
+            <li>
+              <a href="#portfolio"
+                ><i class="fa-solid fa-briefcase nav-icon"></i>Portfolio</a
+              >
+            </li>
+            <li>
+              <a href="#contact"
+                ><i class="fa-solid fa-envelope nav-icon"></i>Contact</a
+              >
+            </li>
+            <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+          </ul>
+          <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+        </nav>
+        <div class="header-text">
+          <p>Software Developer</p>
+          <h1>Hi, I'm <span>Subhayu Mondal</span><br />From India</h1>
+        </div>
+      </div>
+    </div>
+
+    <!-- -------------about------------- -->
+    <div id="about">
+      <div class="container">
+        <div class="row">
+          <div class="about-col-1">
+            <img src="images/user3.png" alt="" />
+          </div>
+          <div class="about-col-2">
+            <h1 class="sub-title">About Me</h1>
+            <p>
+              I'm currently pursuing a Diploma in Computer Science and
+              Technology, diving deep into the world of programming, systems,
+              and innovation.
+            </p>
+            <div class="tab-titles">
+              <p class="tab-links active-link" onclick="opentab('skills')">
+                Skills
+              </p>
+              <p class="tab-links" onclick="opentab('experience')">
+                Experience
+              </p>
+              <p class="tab-links" onclick="opentab('education')">Education</p>
+            </div>
+            <div class="tab-contents active-tab" id="skills">
+              <ul>
+                <li>
+                  <span>UI/UX Design</span><br />Creating intuitive and visually
+                  appealing web interfaces focused on user experience
+                </li>
+                <li>
+                  <span>Web Development</span><br />Building responsive websites
+                  and web apps using HTML, CSS, and JavaScript
+                </li>
+                <li>
+                  <span>Software Development</span><br />Developing modular
+                  tools and applications using C and C++
+                </li>
+              </ul>
+            </div>
+            <div class="tab-contents" id="experience">
+              <ul>
+                <li>
+                  <span>Software Development</span><br />Building console-based
+                  applications using C and C++
+                </li>
+                <li>
+                  <span>Version Control</span><br />Managing projects with Git
+                  and GitHub, including branching and conflict resolution
+                </li>
+                <li></li>
+                <li>
+                  <span>Web Technologies</span><br />Creating responsive
+                  websites using HTML, CSS, and JavaScript
+                </li>
+                <li>
+                  <span>Problem Solving</span><br />Practicing algorithmic
+                  thinking and debugging through hands-on coding challenges
+                </li>
+              </ul>
+            </div>
+            <div class="tab-contents" id="education">
+              <ul>
+                <li>
+                  <span>2023–2026</span><br />Pursuing Diploma in
+                  ComputerScience & Technology
+                </li>
+                <li>
+                  <span>2023</span><br />Completed Higher Secondary with 71.4%
+                </li>
+                <li>
+                  <span>2020</span><br />Completed Secondary Education with
+                  75.57%
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- ---------------------Services---------------- -->
+
+    <div id="services">
+      <div class="container">
+        <h1 class="sub-title">My Services</h1>
+        <div class="services-list">
+          <div>
+            <i class="fa-solid fa-code"></i>
+            <h2>Web Design</h2>
+            <p>
+              Creating responsive websites using HTML and CSS, with clean
+              layouts and mobile-friendly design principles.
+            </p>
+            <a href="#">Learn more</a>
+          </div>
+          <div>
+            <i class="fa-solid fa-crop-simple"></i>
+            <h2>UI/UX Design</h2>
+            <p>
+              Designing intuitive user interfaces and improving user experience
+              through thoughtful layout and interaction flow.
+            </p>
+            <a href="#">Learn more</a>
+          </div>
+          <div>
+            <i class="fa-solid fa-robot"></i>
+            <h2>Software Development</h2>
+            <p>
+              Building modular CLI tools in C/C++ with cart logic, billing
+              features, and menu-driven architecture.
+            </p>
+            <a href="#">Learn more</a>
+          </div>
+          <div>
+            <i class="fa-brands fa-github"></i>
+            <h2>Git & Workflow Setup</h2>
+            <p>
+              Managing projects with Git and GitHub, resolving merge conflicts,
+              and customizing batch scripts for clean code execution.
+            </p>
+            <a href="#">Learn more</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ---------------portfolio------------------ -->
+
+    <div id="portfolio">
+      <div class="container">
+        <h1 class="sub-title">My Work</h1>
+        <div class="work-list">
+          <div class="work">
+            <img src="images/work-1.png" alt="My work 1" />
+            <div class="layer">
+              <h3>StayBnB</h3>
+              <p>
+                A modern, responsive travel accommodation website inspired by
+                Airbnb. Built using HTML, CSS, and Font Awesome, and fully
+                optimized for desktop and mobile.
+              </p>
+              <a
+                href="https://subhayu-mondal.github.io/StayBnB/"
+                target="_blank"
+              >
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          </div>
+          <div class="work">
+            <img src="images/work-2.png" alt="My work 2" />
+            <div class="layer">
+              <h3>Acadexia</h3>
+              <p>
+                A role-based educational management system with secure
+                authentication and dashboards for Admin, Faculty, and Students
+                to manage academic records efficiently.
+              </p>
+              <a
+                href="https://github.com/Subhayu-Mondal/Acadexia"
+                target="_blank"
+                ><i class="fa-solid fa-arrow-up-right-from-square"></i
+              ></a>
+            </div>
+          </div>
+          <div class="work">
+            <img src="images/work-3.png" alt="My work 3" />
+            <div class="layer">
+              <h3>Terminal-based calculator</h3>
+              <p>
+                A command-line calculator built in C that goes beyond basic
+                arithmetic. It features a modular, menu-driven interface for
+                converting between various units — making it a versatile tool
+                for students, developers, and anyone working with measurements.
+              </p>
+              <a
+                href="https://github.com/Subhayu-Mondal/CLI-ConverterProject"
+                target="_blank"
+                ><i class="fa-solid fa-arrow-up-right-from-square"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+        <a href="#" class="btn">See More</a>
+      </div>
+    </div>
+    <!-- -------------------contact-------------------- -->
+    <div id="contact">
+      <div class="container">
+        <div class="row">
+          <div class="contact-left">
+            <h1 class="sub-title">Contact Me</h1>
+            <p>
+              <a
+                href="mailto:subhayu9647@gmail.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><i class="fa-solid fa-envelope"></i></a
+              >subhayu9647@gmail.com
+            </p>
+            <p>
+              <a href="tel:+919647360013"><i class="fa-solid fa-phone"></i></a
+              >+91 9647360013
+            </p>
+
+            <div class="social-icons">
+              <a
+                href="https://www.facebook.com/share/17W2vAeLur/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="fa-brands fa-facebook-f"></i
+              ></a>
+              <a
+                href="https://www.instagram.com/subhayu._"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="fa-brands fa-instagram"></i
+              ></a>
+              <a
+                href="https://x.com/Subhayu30"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><i class="fa-brands fa-x-twitter"></i
+              ></a>
+              <a
+                href="https://www.linkedin.com/in/subhayu-mondal-13a71b294"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="fa-brands fa-linkedin-in"></i
+              ></a>
+              <a
+                href="https://github.com/Subhayu-Mondal"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><i class="fa-brands fa-github"></i
+              ></a>
+            </div>
+            <a href="images/my-cv.pdf" download class="btn btn2">Download CV</a>
+          </div>
+
+          <div class="contact-right">
+            <form name="submit-to-google-sheet">
+              <input
+                type="text"
+                name="Name"
+                placeholder="Full Name (e.g., Subhayu Mondal)"
+                required
+              />
+              <input
+                type="email"
+                name="Email"
+                placeholder="you@example.com"
+                required
+              />
+              <textarea
+                name="Message"
+                rows="4"
+                placeholder="Write your message here..."
+                required
+              ></textarea>
+              <button type="submit" class="btn btn2">Submit</button>
+            </form>
+            <span id="msg"></span>
+          </div>
+        </div>
+      </div>
+      <div class="copyright">
+        <p>
+          © 2025 Subhayu Mondal. All rights reserved.
+          <i class="fa-solid fa-ghost"></i>
+        </p>
+      </div>
+    </div>
+
+    <script>
+      var tablinks = document.getElementsByClassName("tab-links");
+      var tabcontents = document.getElementsByClassName("tab-contents");
+
+      function opentab(tabname) {
+        for (tablink of tablinks) {
+          tablink.classList.remove("active-link");
+        }
+        for (tabcontent of tabcontents) {
+          tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+      }
+    </script>
+
+    <script>
+      var sidemenu = document.getElementById("sidemenu");
+
+      function openmenu() {
+        sidemenu.style.right = "0";
+      }
+      function closemenu() {
+        sidemenu.style.right = "-200px";
+      }
+
+      // Auto-close menu when a nav link is clicked
+      const menuLinks = sidemenu.querySelectorAll("a");
+
+      menuLinks.forEach((link) => {
+        link.addEventListener("click", () => {
+          closemenu();
+        });
+      });
+    </script>
+
+    <script>
+      const scriptURL =
+        "https://script.google.com/macros/s/AKfycbx5lZ5ccrSQ3G_a3ghGDq-S3h-SLROM47s8OYji1EMEIaEE8PkwR-IcX0LTW-0mgwwc/exec";
+      const form = document.forms["submit-to-google-sheet"];
+      const msg = document.getElementById("msg");
+
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+
+        // Show loading message
+        msg.innerHTML = "Sending...";
+        msg.style.color = "#00ffff"; // Optional: light cyan for loading
+
+        fetch(scriptURL, { method: "POST", body: new FormData(form) })
+          .then((response) => {
+            msg.innerHTML = "✅ Message sent successfully!";
+            msg.style.color = "#25D366"; // WhatsApp green for success
+            form.reset();
+            setTimeout(() => {
+              msg.innerHTML = "";
+            }, 4000);
+          })
+          .catch((error) => {
+            msg.innerHTML = "❌ Something went wrong. Please try again.";
+            msg.style.color = "#ff004f"; // Error red
+            console.error("Error!", error.message);
+          });
+      });
+    </script>
+  </body>
+</html>
